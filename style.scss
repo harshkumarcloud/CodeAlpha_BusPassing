@@ -1,0 +1,34 @@
+@import "bootstrap/functions";
+@import "bootstrap/variables";
+@import "bootstrap/mixins";
+
+/* Base */
+@import "site-base";
+/* Navbar */
+@import "site-navbar";
+/* Blocks */
+@import "site-blocks";
+
+/* Section Headings */
+.site-section-heading {
+    &.site-section-heading-sm {
+        font-size: 1.5rem;
+        @include media-breakpoint-up(md) {
+            font-size: $font-size-base + 2rem;
+        }
+    }
+
+    &.site-section-heading-lg {
+        font-size: 3rem;
+        @include media-breakpoint-up(md) {
+            font-size: $font-size-base + 4rem;
+        }
+    }
+
+    &.site-section-heading-xl {
+        font-size: 4rem;
+        @include media-breakpoint-up(md) {
+            font-size: $font-size-base + 5rem;
+        }
+    }
+}
